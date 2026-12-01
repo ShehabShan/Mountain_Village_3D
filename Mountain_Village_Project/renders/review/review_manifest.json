@@ -1,0 +1,58 @@
+{
+  "updated_utc": "2026-12-01T20:24:04+00:00",
+  "target_max_bytes": 460800,
+  "records": [
+    {
+      "milestone": "Phase 1A",
+      "source": "renders/benchmarks/phase1a_vs_gen00_comparison.png",
+      "output": "renders/review/phase1a_vs_gen00_comparison.jpg",
+      "width": 1068,
+      "height": 1280,
+      "bytes": 227822,
+      "quality": 82,
+      "target_met": true,
+      "verified_width": 1068,
+      "verified_height": 1280,
+      "updated_utc": "2026-12-01T20:24:04+00:00"
+    },
+    {
+      "milestone": "Phase 1A",
+      "source": "renders/phase_01a_landform/phase1a_hero_benchmark.png",
+      "output": "renders/review/phase1a_hero_benchmark.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 74710,
+      "quality": 82,
+      "target_met": true,
+      "verified_width": 1280,
+      "verified_height": 720,
+      "updated_utc": "2026-12-01T20:24:04+00:00"
+    },
+    {
+      "milestone": "Phase 1A",
+      "source": "renders/phase_01a_landform/phase1a_aerial_3q.png",
+      "output": "renders/review/phase1a_aerial_3q.jpg",
+      "width": 1280,
+      "height": 720,
+      "bytes": 70911,
+      "quality": 82,
+      "target_met": true,
+      "verified_width": 1280,
+      "verified_height": 720,
+      "updated_utc": "2026-12-01T20:24:04+00:00"
+    },
+    {
+      "milestone": "Phase 1A",
+      "source": "renders/phase_01a_landform/phase1a_blender_viewport.png",
+      "output": "renders/review/phase1a_blender_viewport.jpg",
+      "width": 1280,
+      "height": 678,
+      "bytes": 114205,
+      "quality": 82,
+      "target_met": true,
+      "verified_width": 1280,
+      "verified_height": 678,
+      "updated_utc": "2026-12-01T20:24:04+00:00"
+    }
+  ]
+}

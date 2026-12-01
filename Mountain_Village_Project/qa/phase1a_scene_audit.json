@@ -1,0 +1,78 @@
+{
+  "ok": true,
+  "units": {
+    "system": "METRIC",
+    "scale_length": 1.0,
+    "length": "METERS",
+    "warn": null
+  },
+  "objects": 33,
+  "issues": {
+    "unapplied_scale": [
+      "SM_CliffRock_01",
+      "SM_CliffRock_02",
+      "SM_CliffRock_03",
+      "SM_CliffRock_04",
+      "SM_CliffRock_05",
+      "SM_CliffRock_06",
+      "SM_CliffRock_07",
+      "SM_CliffRock_08",
+      "SM_CliffRock_09",
+      "SM_CliffRock_10",
+      "SM_CliffRock_11",
+      "SM_CliffRock_12",
+      "SM_CliffRock_13",
+      "SM_CliffRock_14",
+      "SM_CliffRock_15",
+      "SM_CliffRock_16",
+      "FX_Blockout_GorgeMistVol",
+      "FX_Blockout_RearSaddleMistVol"
+    ],
+    "rotated": [
+      "SM_CliffRock_01",
+      "SM_CliffRock_02",
+      "SM_CliffRock_03",
+      "SM_CliffRock_04",
+      "SM_CliffRock_05",
+      "SM_CliffRock_06",
+      "SM_CliffRock_07",
+      "SM_CliffRock_08",
+      "SM_CliffRock_09",
+      "SM_CliffRock_10",
+      "SM_CliffRock_11",
+      "SM_CliffRock_12",
+      "SM_CliffRock_13",
+      "SM_CliffRock_14",
+      "SM_CliffRock_15",
+      "SM_CliffRock_16"
+    ],
+    "multi_user_mesh": [
+      "SM_CliffRock_01",
+      "SM_CliffRock_02",
+      "SM_CliffRock_03",
+      "SM_CliffRock_04",
+      "SM_CliffRock_05",
+      "SM_CliffRock_06",
+      "SM_CliffRock_07",
+      "SM_CliffRock_08",
+      "SM_CliffRock_09",
+      "SM_CliffRock_10",
+      "SM_CliffRock_11",
+      "SM_CliffRock_12",
+      "SM_CliffRock_13",
+      "SM_CliffRock_14",
+      "SM_CliffRock_15",
+      "SM_CliffRock_16",
+      "FX_Blockout_GorgeMistVol",
+      "FX_Blockout_RearSaddleMistVol"
+    ]
+  },
+  "images": {
+    "missing": [],
+    "packed": 0,
+    "absolute_paths": []
+  },
+  "orphans": 0,
+  "linked_libraries": [],
+  "fixed": []
+}

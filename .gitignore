@@ -1,0 +1,13 @@
+# Python / bytecode
+__pycache__/
+*.py[cod]
+
+# Blender auto-save / temp backup files (explicit checkpoints live in blend/scenes & blend/backups)
+*.blend1
+*.blend2
+*.blend@
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
